@@ -1,0 +1,45 @@
+
+### GET semua produk
+GET http://localhost:3000/products
+
+###
+
+### GET produk berdasarkan ID
+GET http://localhost:3000/products/1
+
+###
+
+### GET produk yang tidak ditemukan
+GET http://localhost:3000/products/999
+
+###
+
+### SEARCH produk
+GET http://localhost:3000/search?nama=Keyboard
+
+###
+
+### POST tambah produk
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+  "nama": "Laptop",
+  "harga": 7500000,
+  "stok": 5
+}
+
+###
+
+### PUT ubah produk
+PUT http://localhost:3000/products/1
+Content-Type: application/json
+
+{
+  "harga": 175000
+}
+
+###
+
+### DELETE produk
+DELETE http://localhost:3000/products/2
